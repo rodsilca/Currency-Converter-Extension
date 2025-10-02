@@ -1,0 +1,10 @@
+{
+    "name": "Currency Converter",
+    "version": "1.0",
+    "manifest_version":3,
+    "description":"Currency converter extension",
+    "action": {
+        "default_icon": "currencyIcon.png",
+        "default_popup": "index.html"
+    }
+}
