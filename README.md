@@ -35,7 +35,7 @@ Siga os passos abaixo:
 const apiKey = "YOUR API KEY";
 ```
 
-### 1. Instale a Extensão no Navegador (Exemplo para Chrome/Edge)
+### 2. Instale a Extensão no Navegador (Exemplo para Chrome/Edge)
 1. Abra seu navegador.
 2. Acesse a página de extensões:
     - Chrome: chrome://extensions
